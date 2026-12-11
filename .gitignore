@@ -1,0 +1,22 @@
+# Python bytecode and caches
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+
+# Local export output
+build/
+
+# Credentials and signing material: never commit
+*.pem
+*.key
+secrets/
+
+# Local assistant settings
+.claude/
+
+# OS / editor cruft
+.DS_Store
+Thumbs.db
+desktop.ini
+.idea/
