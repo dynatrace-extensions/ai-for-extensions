@@ -50,7 +50,7 @@ The development skill also handles these without running the full phase sequence
 
 ## Installation
 
-Installation is manual: copy the folders you want into your assistant's skills directory. Each resource's folder and its own documentation say where it goes.
+You can direct your AI coding assistant at this repository to have the skills installed or install it manually. To install it manually, copy the folders you want into your assistant's skills directory. Each resource's folder and its own documentation say where it goes.
 
 From a local copy of this repository, with Claude Code, for the two skills:
 
